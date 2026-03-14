@@ -1,0 +1,11 @@
+!define TEST_SYSTEM {slim}
+!path target/test-classes
+!path target/classes
+
+|import|
+|demo.fitnesse|
+
+|script|LoginFixture|
+|username|demo-user|
+|password|demo-pass|
+|check|loginSucceeds|true|

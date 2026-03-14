@@ -1,0 +1,9 @@
+!define TEST_SYSTEM {slim}
+!path target/test-classes
+!path target/classes
+
+|import|
+|demo.fitnesse|
+
+|script|GoogleNavigationFixture|
+|check|pageTitleContainsGoogle|true|
